@@ -127,7 +127,7 @@ LOCKED -> (terminal state)
 REVOKED -> (terminal state)
 ```
 
-## Assumptions and Trade-offs
+## Assumptions 
 
 ### Assumptions
 - Single user system, no authentication required
@@ -135,18 +135,6 @@ REVOKED -> (terminal state)
 - Field positions stored but layout rendering simplified
 - Signature field accepts text input as placeholder
 
-### Trade-offs
-- Used in-memory storage instead of persistent database for simplicity
-- No real signature capture implementation
-- Minimal field validation on frontend
-- No optimistic updates for API calls
-
-### Future Improvements
-- Add PostgreSQL or MongoDB for data persistence
-- Implement user authentication and authorization
-- Add real signature capture with canvas
-- Implement field position-based visual layout
-- Add contract versioning and audit trail
 
 ## Technologies Used
 
@@ -162,7 +150,4 @@ REVOKED -> (terminal state)
 - React Router
 - Vite
 
-## Author
-
-Vishal Kr Maurya
 
